@@ -130,7 +130,7 @@ When we use a `Column` in another component, we must pass all props into the `Co
 
 ## VStack
 
-The most common white space on screen is between elements stacked vertically. For this use case, we provide a ‘VStack’ component that accepts a ‘space’ prop. It accepts most units and values as well as spacing properties in the `Theme`.
+The most common white space on screen is between elements stacked vertically. For this use case, we provide a `VStack` component that accepts a ‘space’ prop. It accepts most units and values as well as spacing properties in the `Theme`.
 
 ### Use cases
 - Consistent spacing between sections of a website
