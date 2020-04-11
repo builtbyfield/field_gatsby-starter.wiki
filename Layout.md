@@ -174,7 +174,7 @@ The most common white space on screen is between elements stacked vertically. Fo
 
 ### Example
 
-![Inline](https://user-images.githubusercontent.com/21248254/79053406-579a6c80-7bfa-11ea-811c-d1523a2eabd0.png)
+![Inline](https://user-images.githubusercontent.com/21248254/79053532-61709f80-7bfb-11ea-9c54-e23abd5f4fb1.png)
 
 ```js
 <Inline space={8}>
