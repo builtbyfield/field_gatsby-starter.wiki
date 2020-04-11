@@ -205,7 +205,7 @@ The most common white space on screen is between elements stacked vertically. Fo
 
 # Inline
 
-If you’d like to render a set of components in a row with equal spacing around them, wrapping onto multiple lines when necessary, we provide an ‘Inline’ component.
+If you’d like to render a set of components in a row with equal spacing around them, wrapping onto multiple lines when necessary, we provide an `Inline` component.
 
 ### Use cases
 - 
@@ -229,7 +229,7 @@ If you’d like to render a set of components in a row with equal spacing around
 
 # ContentBlock
 
-By default, all layout components will render full width; however, most applications will want to limit the width of content on the screen. In order to address this, we provide the ‘ContentBlock’ component that sets a maximum width and centres content horizontally.
+By default, all layout components will render full width; however, most applications will want to limit the width of content on the screen. In order to address this, we provide the `ContentBlock` component that sets a maximum width and centres content horizontally.
 
 ### Use cases
 - 
