@@ -62,7 +62,7 @@ The `Box` method has been popularized by major companies such as [Segment](https
 
 # Card
 
-Rather than nesting content in arbitrary ‘Box’ elements, you may prefer to use standard ‘Card’ elements instead.
+Rather than nesting content in arbitrary `Box` elements, you may prefer to use standard `Card` elements instead.
 
 ### Use cases
 - 
