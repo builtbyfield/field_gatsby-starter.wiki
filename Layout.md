@@ -14,7 +14,6 @@ We borrow ideas for layout heavily from [Braid Design System](https://seek-oss.g
 - [Card](#card)
 - [Flex](#flex)
 - [Columns](#columns)
-  - [Column](#column)
 - [Stacks](#stacks)
   - [VStack](#vstack)
   - [HStack](#hstack)
@@ -31,12 +30,12 @@ We borrow ideas for layout heavily from [Braid Design System](https://seek-oss.g
 ‘Box’ is the most low-level layout component. Its job is to render an individual element on the screen.
 
 ### Use cases
-- Consistent spacing between sections of a website
+- 
 - 
 
 ### Example
 
-![Box](https://user-images.githubusercontent.com/21248254/79051253-74c83e80-7bec-11ea-8cf0-68bb8c543bf0.png)
+![Box](https://user-images.githubusercontent.com/21248254/79052783-1acc7680-7bf6-11ea-980f-50a35e2f42dc.png)
 
 ```js
 <Box width={128} m={32} pb="100%" />
@@ -44,10 +43,56 @@ We borrow ideas for layout heavily from [Braid Design System](https://seek-oss.g
 
 # Card
 
+### Use cases
+- 
+- 
+
+### Example
+
+![Card](https://user-images.githubusercontent.com/21248254/79052784-1bfda380-7bf6-11ea-9d59-9bff612cbd4c.png)
+
+```js
+<Card px={64} py={32}>
+  <Text>
+    Lorem ipsum dolor. Aenean rutrum in sem a ullamcorper. Integer
+    ut euismod urna. Interdum et malesuada fames ac ante ipsum primis
+    in faucibus.
+  </Text>
+</Card>
+```
+
 # Flex
 
+### Use cases
+- 
+- 
+
+### Example
+
+![Flex](https://user-images.githubusercontent.com/21248254/79052786-1c963a00-7bf6-11ea-8b1d-d898bffdabba.png)
+
+```js
+<Flex justifyContent="space-between">
+  <Card />
+  <Card />
+</Flex>
+```
+
 # Columns
-## Column
+
+### Use cases
+- 
+- 
+
+### Example
+
+![Columns](https://user-images.githubusercontent.com/21248254/79052911-da212d00-7bf6-11ea-9ba6-da95c7610c70.png)
+
+```js
+<Columns>
+  <Column width={8 / 16} />
+</Columns>
+```
 
 # Stacks
 
@@ -101,4 +146,99 @@ The most common white space on screen is between elements stacked vertically. Fo
     GitHub
   </Text>
 </HStack>
+```
+
+# Divider
+
+### Use cases
+- 
+- 
+
+### Example
+
+![Divider](https://user-images.githubusercontent.com/21248254/79053405-579a6c80-7bfa-11ea-8880-03cb7c321e03.png)
+
+```js
+<VStack space={32}>
+  <Text>Lorem ipsum dolor</Text>
+  <Divider />
+  <Text>Phasellus ipsum tortor</Text>
+</VStack>
+```
+
+# Inline
+
+### Use cases
+- 
+- 
+
+### Example
+
+![Inline](https://user-images.githubusercontent.com/21248254/79053406-579a6c80-7bfa-11ea-811c-d1523a2eabd0.png)
+
+```js
+<Inline space={8}>
+  <Text>Lorem ipsum</Text>
+  <Text>Phasellus tortor</Text>
+  <Text>Integer ut</Text>
+  <Text>Euismod urna</Text>
+</Inline>
+```
+
+# ContentBlock
+
+### Use cases
+- 
+- 
+
+### Example
+
+![ContentBlock](https://user-images.githubusercontent.com/21248254/79053404-5701d600-7bfa-11ea-8742-cd6d12655655.png)
+
+```js
+<ContentBlock maxWidth={512}>
+  <Card>
+    <Text>
+      Suspendisse dignissim dapibus elit, vel egestas felis pharetra
+      non. Cras malesuada, massa nec ultricies efficitur, lectus ante
+      consequat magna, a porttitor massa ex ut quam.
+    </Text>
+  </Card>
+</ContentBlock>
+```
+
+# Wrapper
+
+### Use cases
+- 
+- 
+
+### Example
+
+![Wrapper](https://user-images.githubusercontent.com/21248254/79053407-58330300-7bfa-11ea-918b-07151bbcdd8b.png)
+
+```js
+<Wrapper px={32}>
+  <Card>
+    <Text>
+      Suspendisse dignissim dapibus elit, vel egestas felis pharetra
+      non. Cras malesuada, massa nec ultricies efficitur, lectus ante
+      consequat magna, a porttitor massa ex ut quam.
+    </Text>
+  </Card>
+</Wrapper>
+```
+
+# AspectRatio
+
+### Use cases
+- 
+- 
+
+### Example
+
+![AspectRatio](https://user-images.githubusercontent.com/21248254/79053402-56693f80-7bfa-11ea-897a-223d069608ea.png)
+
+```js
+<AspectRatio ratio="2:1" bg="brand.primary" />
 ```
