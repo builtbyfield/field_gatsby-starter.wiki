@@ -6,6 +6,8 @@ All of the components referenced below can be infinitely nested within each othe
 
 We borrow ideas for layout heavily from [Braid Design System](https://seek-oss.github.io/braid-design-system/).
 
+***
+
 # Table of contents
 
 <!--toc-start-->
@@ -26,11 +28,17 @@ We borrow ideas for layout heavily from [Braid Design System](https://seek-oss.g
 
 <!--toc-end-->
 
+
+***
+
+
 # Spacing
 
 ### Use cases
 - 
 - 
+
+***
 
 # Box
 
@@ -47,6 +55,8 @@ We borrow ideas for layout heavily from [Braid Design System](https://seek-oss.g
 ```js
 <Box width={128} m={32} pb="100%" />
 ```
+
+***
 
 # Card
 
@@ -68,6 +78,8 @@ We borrow ideas for layout heavily from [Braid Design System](https://seek-oss.g
 </Card>
 ```
 
+***
+
 # Flex
 
 ### Use cases
@@ -85,6 +97,8 @@ We borrow ideas for layout heavily from [Braid Design System](https://seek-oss.g
 </Flex>
 ```
 
+***
+
 # Columns
 
 ### Use cases
@@ -100,6 +114,8 @@ We borrow ideas for layout heavily from [Braid Design System](https://seek-oss.g
   <Column width={8 / 16} />
 </Columns>
 ```
+
+***
 
 # Stacks
 
@@ -155,6 +171,8 @@ The most common white space on screen is between elements stacked vertically. Fo
 </HStack>
 ```
 
+***
+
 # Divider
 
 ### Use cases
@@ -172,6 +190,8 @@ The most common white space on screen is between elements stacked vertically. Fo
   <Text>Phasellus ipsum tortor</Text>
 </VStack>
 ```
+
+***
 
 # Inline
 
@@ -193,6 +213,8 @@ The most common white space on screen is between elements stacked vertically. Fo
   <Text>Porttitor massa</Text>
 </Inline>
 ```
+
+***
 
 # ContentBlock
 
@@ -216,6 +238,8 @@ The most common white space on screen is between elements stacked vertically. Fo
 </ContentBlock>
 ```
 
+***
+
 # Wrapper
 
 ### Use cases
@@ -237,6 +261,8 @@ The most common white space on screen is between elements stacked vertically. Fo
   </Card>
 </Wrapper>
 ```
+
+***
 
 # AspectRatio
 
