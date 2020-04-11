@@ -10,6 +10,7 @@ We borrow ideas for layout heavily from [Braid Design System](https://seek-oss.g
 
 <!--toc-start-->
 
+- [Spacing](#spacing)
 - [Box](#box)
 - [Card](#card)
 - [Flex](#flex)
@@ -24,6 +25,12 @@ We borrow ideas for layout heavily from [Braid Design System](https://seek-oss.g
 - [AspectRatio](#aspectratio)
 
 <!--toc-end-->
+
+# Spacing
+
+### Use cases
+- 
+- 
 
 # Box
 
