@@ -36,16 +36,18 @@ We borrow ideas for layout heavily from [Braid Design System](https://seek-oss.g
 
 ### Use cases
 - 
-- 
 
 ***
 
-# Box
+# 📦 (Box)
 
-‘Box’ is the most low-level layout component. Its job is to render an individual element on the screen.
+‘Box’ is the most low-level layout component. It serves as the foundational building block for almost every other component. We inject a number of style props from [styled-system](https://styled-system.com/) into a `div` allowing us to quickly and easily manipulate CSS properties without writing CSS classes for every definition.
+
+This approach also gives us easy access to our `Theme` which offers us the ability to consistently reference `spacing`, `fonts`, `colors`, `breakpoints`, and other features with less mark up.
+
+The `Box` method has been popularized by major companies such as [Segment](https://github.com/segmentio/ui-box).
 
 ### Use cases
-- 
 - 
 
 ### Example
@@ -60,8 +62,9 @@ We borrow ideas for layout heavily from [Braid Design System](https://seek-oss.g
 
 # Card
 
+Rather than nesting content in arbitrary ‘Box’ elements, you may prefer to use standard ‘Card’ elements instead.
+
 ### Use cases
-- 
 - 
 
 ### Example
@@ -82,8 +85,9 @@ We borrow ideas for layout heavily from [Braid Design System](https://seek-oss.g
 
 # Flex
 
+`Flex` is essentially the same as `Box` except is has `display: flex-box` enabled by default. This small addition can reduce mark up in a large project and helps people exploring DOM nodes to more easily pinpoint which elements are `flex`-enabled elements and which are not.
+
 ### Use cases
-- 
 - 
 
 ### Example
@@ -101,8 +105,13 @@ We borrow ideas for layout heavily from [Braid Design System](https://seek-oss.g
 
 # Columns
 
+`Columns` is the direct parent of `Column` and defines the spacing between each `Column`. `Columns` can accept both `Theme` properties as well as values as whole numbers or pixels.
+
+We use the `Column` component directly inside and only inside of the `Columns` component. This gives us control over setting column width and allows us to pass down spacing properties from `Columns` to each individual `Column`.
+
+When we use a `Column` in another component, we must pass all props into the `Column` so that the props from `Columns` are absorbed properly. Use a spread operator like `{...props}` to do this.
+
 ### Use cases
-- 
 - 
 
 ### Example
@@ -121,7 +130,7 @@ We borrow ideas for layout heavily from [Braid Design System](https://seek-oss.g
 
 ## VStack
 
-The most common white space on screen is between elements stacked vertically. For this use case, we provide a ‘VStack’ component that accepts a ‘space’ prop.
+The most common white space on screen is between elements stacked vertically. For this use case, we provide a ‘VStack’ component that accepts a ‘space’ prop. It accepts most units and values as well as spacing properties in the `Theme`.
 
 ### Use cases
 - Consistent spacing between sections of a website
@@ -151,6 +160,8 @@ The most common white space on screen is between elements stacked vertically. Fo
 
 ## HStack
 
+`HStack` allows us to horizontally stack elements by a value define by the `space` prop. It accepts most units and values as well as spacing properties in the `Theme`.
+
 ### Use cases
 - Consistent spacing between components that you don't want to wrap
 - 
@@ -177,7 +188,6 @@ The most common white space on screen is between elements stacked vertically. Fo
 
 ### Use cases
 - 
-- 
 
 ### Example
 
@@ -195,8 +205,9 @@ The most common white space on screen is between elements stacked vertically. Fo
 
 # Inline
 
+If you’d like to render a set of components in a row with equal spacing around them, wrapping onto multiple lines when necessary, we provide an ‘Inline’ component.
+
 ### Use cases
-- 
 - 
 
 ### Example
@@ -218,8 +229,9 @@ The most common white space on screen is between elements stacked vertically. Fo
 
 # ContentBlock
 
+By default, all layout components will render full width; however, most applications will want to limit the width of content on the screen. In order to address this, we provide the ‘ContentBlock’ component that sets a maximum width and centres content horizontally.
+
 ### Use cases
-- 
 - 
 
 ### Example
@@ -242,8 +254,11 @@ The most common white space on screen is between elements stacked vertically. Fo
 
 # Wrapper
 
+We use the `Wrapper` to center and max-out content so that we maintain readable text and organized content through the main spreads of the project.
+
+This controls the margins on each side of the content so that content never bleeds into the edge of the screen.
+
 ### Use cases
-- 
 - 
 
 ### Example
@@ -266,8 +281,12 @@ The most common white space on screen is between elements stacked vertically. Fo
 
 # AspectRatio
 
+Takes the property `ratio` and splits it into an array which then has its values divided by each other and multiplied by 100%. This results in a component where child elements are confined to space.
+
+Assigning `overflow: hidden` to the component will hide anything that might be larger than the aspect ratio.
+
 ### Use cases
-- 
+- Good for images and video elements
 - 
 
 ### Example
