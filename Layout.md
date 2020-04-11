@@ -182,6 +182,8 @@ The most common white space on screen is between elements stacked vertically. Fo
   <Text>Phasellus tortor</Text>
   <Text>Integer ut</Text>
   <Text>Euismod urna</Text>
+  <Text>Lectus ante</Text>
+  <Text>Porttitor massa</Text>
 </Inline>
 ```
 
