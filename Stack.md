@@ -1,0 +1,1 @@
+The most common white space on screen is between elements stacked vertically. For this use case, we provide a ‘Stack’ component that accepts a ‘space’ prop.
