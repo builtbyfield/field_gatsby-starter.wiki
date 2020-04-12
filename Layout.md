@@ -48,7 +48,7 @@ This approach also gives us easy access to our `Theme` which offers us the abili
 The `Box` method has been popularized by major companies such as [Segment](https://github.com/segmentio/ui-box).
 
 ### Use cases
-- 
+- Foundational spacing where we don't need the extra features of other, more complex layout components
 
 ### Example
 
@@ -65,7 +65,7 @@ The `Box` method has been popularized by major companies such as [Segment](https
 Rather than nesting content in arbitrary `Box` elements, you may prefer to use standard `Card` elements instead.
 
 ### Use cases
-- 
+- Components with defined containers
 
 ### Example
 
@@ -88,7 +88,8 @@ Rather than nesting content in arbitrary `Box` elements, you may prefer to use s
 `Flex` is essentially the same as `Box` except is has `display: flex-box` enabled by default. This small addition can reduce mark up in a large project and helps people exploring DOM nodes to more easily pinpoint which elements are `flex`-enabled elements and which are not.
 
 ### Use cases
-- 
+- Low level flexible spacing
+- When we want to use things like `justify-content: space-between`
 
 ### Example
 
@@ -112,7 +113,8 @@ We use the `Column` component directly inside and only inside of the `Columns` c
 When we use a `Column` in another component, we must pass all props into the `Column` so that the props from `Columns` are absorbed properly. Use a spread operator like `{...props}` to do this.
 
 ### Use cases
-- 
+- Layout of major areas of an application
+- Elements that wrap (use responsive props for this, e.g. `width={['100%', '50%']}`)
 
 ### Example
 
@@ -130,11 +132,11 @@ When we use a `Column` in another component, we must pass all props into the `Co
 
 ## VStack
 
-The most common white space on screen is between elements stacked vertically. For this use case, we provide a `VStack` component that accepts a ‘space’ prop. It accepts most units and values as well as spacing properties in the `Theme`.
+The most common white space on screen is between elements stacked vertically. For this use case, we provide a `VStack` component that accepts a ‘space’ prop. It accepts most units and values as well as spacing properties in the `Theme`. Set the prop `dividers` to `true` to separate children with horizontal dividers.
 
 ### Use cases
 - Consistent spacing between sections of a website
-- 
+- Lists
 
 ### Example
 
@@ -160,11 +162,11 @@ The most common white space on screen is between elements stacked vertically. Fo
 
 ## HStack
 
-`HStack` allows us to horizontally stack elements by a value define by the `space` prop. It accepts most units and values as well as spacing properties in the `Theme`.
+`HStack` allows us to horizontally stack elements by a value define by the `space` prop. It accepts most units and values as well as spacing properties in the `Theme`. Set the prop `dividers` to `true` to separate children with vertical dividers.
 
 ### Use cases
 - Consistent spacing between components that you don't want to wrap
-- 
+- Placing icons or images beside text
 
 ### Example
 
@@ -186,8 +188,10 @@ The most common white space on screen is between elements stacked vertically. Fo
 
 # Divider
 
+The `Divider` is used in different components, like `VStack`, and allows us to easy create divisions of content with a consistent appearance.
+
 ### Use cases
-- 
+- Between sections of content
 
 ### Example
 
@@ -208,7 +212,8 @@ The most common white space on screen is between elements stacked vertically. Fo
 If you’d like to render a set of components in a row with equal spacing around them, wrapping onto multiple lines when necessary, we provide an `Inline` component.
 
 ### Use cases
-- 
+- A set of tags or badges
+- Displaying usernames in a list
 
 ### Example
 
@@ -229,10 +234,10 @@ If you’d like to render a set of components in a row with equal spacing around
 
 # ContentBlock
 
-By default, all layout components will render full width; however, most applications will want to limit the width of content on the screen. In order to address this, we provide the `ContentBlock` component that sets a maximum width and centres content horizontally.
+By default, all layout components will render full width; however, most applications will want to limit the width of content on the screen. In order to address this, we provide the `ContentBlock` component that sets a maximum width and centers content horizontally.
 
 ### Use cases
-- 
+- Hold text to a readable length per line (recommended 60 characters per line)
 
 ### Example
 
@@ -254,12 +259,10 @@ By default, all layout components will render full width; however, most applicat
 
 # Wrapper
 
-We use the `Wrapper` to center and max-out content so that we maintain readable text and organized content through the main spreads of the project.
-
-This controls the margins on each side of the content so that content never bleeds into the edge of the screen.
+We use the `Wrapper` to center and max-out content so that we maintain readable text and organized content through the main spreads of the project. For this we use `ContentBlock`. The difference with `Wrapper` is that it adds margins on each side of the content so that content never bleeds into the edge of the screen.
 
 ### Use cases
-- 
+- Wrap around content sections
 
 ### Example
 
@@ -287,7 +290,6 @@ Assigning `overflow: hidden` to the component will hide anything that might be l
 
 ### Use cases
 - Good for images and video elements
-- 
 
 ### Example
 
